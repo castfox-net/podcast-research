@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this data, please cite it as below and link to the report you used."
 type: dataset
 title: "CastFox Research: Podcast Statistics 2026"
-abstract: "Original aggregate statistics on podcast publishing in 2026 from the CastFox index of 5M+ podcasts: episode length, publishing frequency and podfade, guest rates, AI as a topic, and top sponsors."
+abstract: "Original aggregate statistics on podcast publishing in 2026 from the CastFox index of 5M+ podcasts: episode length, publishing frequency and podfade, guest rates, AI as a topic, top sponsors, and when podcasts get their first sponsor."
 authors:
   - name: "CastFox Research"
   - family-names: "Alfaqeeh"
