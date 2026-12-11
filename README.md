@@ -18,6 +18,8 @@ Original data on how podcasts are made, from the [CastFox](https://www.castfox.n
 | English-language episodes with a guest | 41% | [Guests](#podcast-guest-statistics-2026) |
 | English-language episodes about AI | 4.8% (about 1 in 21) | [AI on podcasts](#ai-on-podcasts-2026) |
 | Most widespread podcast sponsor | Quince (327 publishers) | [Sponsors](#top-podcast-sponsors-2026) |
+| Typical episode of a podcast's first sponsor | Episode 32 (about 11 months after launch) | [First sponsor](#when-do-podcasts-get-their-first-sponsor-2026) |
+| Podcasts with a sponsor by episode 100 | 27.3% | [First sponsor](#when-do-podcasts-get-their-first-sponsor-2026) |
 
 ## Reports
 
@@ -60,6 +62,15 @@ Original data on how podcasts are made, from the [CastFox](https://www.castfox.n
 - Health & wellness (13 brands) and retail & home (12) make up about half of the top 50.
 - Betting brands (PrizePicks, Kalshi, DraftKings) cluster in sports. PrizePicks is the most widespread sponsor on sports podcasts.
 - Podcast advertising has a long tail: 26,623 distinct sponsor names, but only 374 advertised with 10+ publishers.
+
+### When do podcasts get their first sponsor? 2026
+📄 [Full report](https://www.castfox.net/research/when-podcasts-get-first-sponsor-2026?utm_source=github&utm_medium=referral&utm_campaign=research) · 📊 [`data/when-podcasts-get-first-sponsor-2026.csv`](data/when-podcasts-get-first-sponsor-2026.csv)
+
+- The typical podcast credits its first sponsor at episode 32, about 11 months after launch.
+- Only 14.8% of active English-language podcasts have ever credited a sponsor or promo code in their show notes, about 1 in 7.
+- 4.6% of shows have a sponsor by episode 10 and 27.3% by episode 100. After that it flattens (30.2% by episode 250).
+- Few shows launch with a sponsor: 17.1% of sponsored shows had one within their first three episodes.
+- Based on the complete RSS histories of 1,070 active English-language podcasts.
 
 ### Podcast statistics 2026 (hub)
 📄 [Full report](https://www.castfox.net/research/podcast-statistics-2026?utm_source=github&utm_medium=referral&utm_campaign=research) · 📊 [`data/podcast-statistics-2026.csv`](data/podcast-statistics-2026.csv)
