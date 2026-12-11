@@ -1,0 +1,45 @@
+"When podcasts get their first sponsor, active English-language podcasts with complete RSS histories (n=1070 shows)"
+section,group,shows,value_pct
+headline,Ever credited a sponsor or promo code,1070,14.8
+headline,Sponsored shows that had one within 3 episodes,158,17.1
+headline,Ever-sponsored active shows still crediting one in last 12 months,111,52.3
+milestone,Sponsored by episode 10,807,4.6
+milestone,Sponsored by episode 25,604,9.8
+milestone,Sponsored by episode 50,434,16.1
+milestone,Sponsored by episode 100,278,27.3
+milestone,Sponsored by episode 250,126,30.2
+milestone,Sponsored by episode 500,49,24.5
+first_sponsor_episode,Episode 1,18,11.4
+first_sponsor_episode,Episodes 2–3,9,5.7
+first_sponsor_episode,Episodes 4–10,16,10.1
+first_sponsor_episode,Episodes 11–25,28,17.7
+first_sponsor_episode,Episodes 26–50,27,17.1
+first_sponsor_episode,Episodes 51–100,33,20.9
+first_sponsor_episode,Episodes 101–250,18,11.4
+first_sponsor_episode,Episode 251+,9,5.7
+months_to_first_sponsor (after episode 3),Under 6 months,37,28.2
+months_to_first_sponsor (after episode 3),6–12 months,25,19.1
+months_to_first_sponsor (after episode 3),1–2 years,33,25.2
+months_to_first_sponsor (after episode 3),2–4 years,20,15.3
+months_to_first_sponsor (after episode 3),4+ years,16,12.2
+genre,"Technology",28,28.6
+genre,"Sports",69,27.5
+genre,"Business",128,25.8
+genre,"Kids & Family",31,25.8
+genre,"Leisure",56,23.2
+genre,"Health & Fitness",86,17.4
+genre,"News",64,17.2
+genre,"Comedy",31,16.1
+genre,"Education",94,13.8
+genre,"TV & Film",38,13.2
+genre,"Society & Culture",103,9.7
+genre,"Music",54,5.6
+genre,"Arts",96,5.2
+genre,"Religion & Spirituality",97,4.1
+genre,"Fiction",27,3.7
+genre,"Science",31,3.2
+launch_cohort,2005–2015,50,20.0
+launch_cohort,2016–2019,144,22.9
+launch_cohort,2020–2021,328,15.5
+launch_cohort,2022–2023,215,18.1
+launch_cohort,2024–2026,331,7.3
